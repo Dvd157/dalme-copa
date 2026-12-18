@@ -169,7 +169,13 @@
   }
   .back-btn:hover{ color:var(--gold-bright); }
   .selector-grid{
-    display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; margin-top:8px;
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; margin-top:8px;
+  }
+  .selector-card{ position:relative; }
+  .badge-new{
+    position:absolute; top:14px; right:14px; z-index:2;
+    background:var(--gold); color:#15110a; font-size:10px; font-weight:700;
+    letter-spacing:.08em; text-transform:uppercase; padding:4px 9px; border-radius:2px;
   }
   .selector-card{
     border:1px solid var(--line); border-radius:4px; background:var(--surface);
@@ -287,6 +293,15 @@
             <img src="dalme-bubble.jpg" alt="Dalme Bubble">
           </div>
           <h3>Dalme Bubble</h3>
+          <span class="selector-cta">Ver tutorial →</span>
+        </div>
+
+        <div class="selector-card" onclick="showProduct('product4')">
+          <span class="badge-new">Nova</span>
+          <div class="selector-photo">
+            <img src="mini-impressora.jpg" alt="Mini Impressora Dalme — nova versão">
+          </div>
+          <h3>Mini Impressora Dalme — Nova versão</h3>
           <span class="selector-cta">Ver tutorial →</span>
         </div>
       </div>
@@ -410,6 +425,56 @@
         </div>
         <div class="promo-box">
           Marcou, ganhou! Marque a página Dalme nas suas publicações e ganhe um fluido extra na sua próxima compra 🥳
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PRODUTO 4: MINI IMPRESSORA DALME — NOVA VERSÃO ===== -->
+    <div class="product-view" id="product4">
+      <button class="back-btn" onclick="showSelector()">← Voltar</button>
+      <div class="product-block">
+        <div class="product-head">
+          <span class="idx">04</span>
+          <div>
+            <h3 class="product-title">Mini Impressora Dalme — Nova versão</h3>
+            <p>Clique em qualquer vídeo abaixo para assistir. Assista a todos e leia a legenda de cada um.</p>
+          </div>
+        </div>
+        <div class="thumb-grid">
+          <div class="thumb-item" onclick="openVideo('4eds_tw8IwE')">
+            <div class="thumb-img"><img src="https://img.youtube.com/vi/4eds_tw8IwE/mqdefault.jpg" alt="Conferindo as peças"><div class="play-btn">▶</div></div>
+            <span>Conferindo as peças</span>
+          </div>
+          <div class="thumb-item" onclick="openVideo('vBBcr7O1Tq8')">
+            <div class="thumb-img"><img src="https://img.youtube.com/vi/vBBcr7O1Tq8/mqdefault.jpg" alt="Teste de funcionamento"><div class="play-btn">▶</div></div>
+            <span>Teste de funcionamento</span>
+          </div>
+          <div class="thumb-item" onclick="openVideo('t46hqFMCu-I')">
+            <div class="thumb-img"><img src="https://img.youtube.com/vi/t46hqFMCu-I/mqdefault.jpg" alt="Encaixe do cartucho"><div class="play-btn">▶</div></div>
+            <span>Encaixe do cartucho</span>
+          </div>
+          <div class="thumb-item" onclick="openVideo('2fO9ea3CT_U')">
+            <div class="thumb-img"><img src="https://img.youtube.com/vi/2fO9ea3CT_U/mqdefault.jpg" alt="Utilizando o app (versão nova)"><div class="play-btn">▶</div></div>
+            <span>Utilizando o app (versão nova)</span>
+          </div>
+          <div class="thumb-item" onclick="openVideo('x92xpWCJgHE')">
+            <div class="thumb-img"><img src="https://img.youtube.com/vi/x92xpWCJgHE/mqdefault.jpg" alt="Imprimindo no café dicas"><div class="play-btn">▶</div></div>
+            <span>Imprimindo no café dicas</span>
+          </div>
+          <div class="thumb-item" onclick="openVideo('32h5ihklMSw')">
+            <div class="thumb-img"><img src="https://img.youtube.com/vi/32h5ihklMSw/mqdefault.jpg" alt="Armazenamento do cartucho"><div class="play-btn">▶</div></div>
+            <span>Armazenamento do cartucho</span>
+          </div>
+          <div class="thumb-item" onclick="openVideo('dSX4gsN2Ye8')">
+            <div class="thumb-img"><img src="https://img.youtube.com/vi/dSX4gsN2Ye8/mqdefault.jpg" alt="Recarga do cartucho"><div class="play-btn">▶</div></div>
+            <span>Recarga do cartucho</span>
+          </div>
+        </div>
+        <div class="obs-box">
+          <strong>OBS:</strong> assista a todos os vídeos e leia a legenda de cada um — há informações importantes nas legendas.
+        </div>
+        <div class="promo-box">
+          Marque a gente no Instagram e ganhe descontos em compras 🙏🏻❤️
         </div>
       </div>
     </div>
